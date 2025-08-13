@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Traducteur Multilingue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2> Traducteur Multilingue</h2>
+        <textarea id="inputText" placeholder="Entrez votre texte..."></textarea>
+
+        <div class="selects">
+            <select id="srcLang">
+                <option>Français</option>
+                <option>Anglais</option>
+                <option>Allemand</option>
+                <option>Espagnol</option>
+                <option>Italien</option>
+            </select>
+
+            <select id="tgtLang">
+                <option>Français</option>
+                <option>Anglais</option>
+                <option>Allemand</option>
+                <option>Espagnol</option>
+                <option>Italien</option>
+                <option>Arabe</option>
+            </select>
+        </div>
+
+        <button id="translateBtn">Traduire</button>
+
+        <h3>Résultat :</h3>
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
